@@ -72,7 +72,7 @@ if __name__ == "__main__":
     start2 = time.time()
     
     results = []
-    exceptions = [] #classification erros from dash
+    exceptions = [] #classification errors from dash
     exceptions2 = [] #mostly index not found or unable to open errors from the parquet file
     counter = 0 #number of spectra classified succesfully
     counter2 = 0 #number of spectra with bad class
